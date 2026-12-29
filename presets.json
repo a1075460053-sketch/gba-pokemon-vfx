@@ -1,0 +1,507 @@
+[
+  {
+    "id": 10,
+    "key": "scratch",
+    "name": "抓",
+    "attribute": "一般",
+    "family": "atlas18fx",
+    "effect_group": "air",
+    "source": "atlas18fx/fx.cpp",
+    "parameters": [
+      {
+        "name": "life",
+        "value": 0.38
+      },
+      {
+        "name": "radius",
+        "value": 13
+      },
+      {
+        "name": "count",
+        "value": 3
+      },
+      {
+        "name": "approved_hit_scale",
+        "value": 1.6
+      },
+      {
+        "name": "approved_hit_chip_span",
+        "value": 32
+      }
+    ],
+    "palette_rgba": [
+      "00000000",
+      "503247ff",
+      "78474aff",
+      "a15c4dff",
+      "d08b5aff",
+      "ffbb68ff",
+      "ffd699ff",
+      "fff1cbff",
+      "fff8e5ff",
+      "ffffffff",
+      "ffbb6850",
+      "a15c4d8f"
+    ],
+    "tags": [
+      "一般",
+      "air",
+      "element:normal",
+      "shape:sweep",
+      "use:attack",
+      "category:physical",
+      "stage:cast",
+      "stage:hit",
+      "stage:decay",
+      "algorithm_group:air",
+      "family:atlas18fx",
+      "已定稿",
+      "原6.3程序化"
+    ],
+    "renderer": "cpp"
+  },
+  {
+    "id": 53,
+    "key": "flamethrower",
+    "name": "喷射火焰",
+    "attribute": "火",
+    "renderer": "cpp_stream",
+    "source": "streams/stream.hpp",
+    "entry": "gba_vfx::stream::rgba",
+    "material": "Fire",
+    "impact_entry": "gba_vfx::stream::flamethrower_impact",
+    "parameters": [
+      {
+        "name": "radius",
+        "value": 9.2
+      },
+      {
+        "name": "speed",
+        "value": 162
+      },
+      {
+        "name": "hz",
+        "value": 23
+      },
+      {
+        "name": "curl",
+        "value": 0.26
+      },
+      {
+        "name": "tail",
+        "value": 0.24
+      },
+      {
+        "name": "life",
+        "value": 0.53
+      },
+      {
+        "name": "sparks",
+        "value": 0.54
+      },
+      {
+        "name": "smoke",
+        "value": 0.55
+      },
+      {
+        "name": "hold",
+        "value": 0.82
+      },
+      {
+        "name": "burst",
+        "value": 13
+      }
+    ],
+    "tags": [
+      "element:fire",
+      "shape:stream",
+      "category:special"
+    ]
+  },
+  {
+    "id": 84,
+    "key": "thundershock",
+    "name": "电击",
+    "attribute": "电",
+    "renderer": "cpp_electric",
+    "source": "electric/live.hpp",
+    "entry": "gba_vfx::electric::render",
+    "profile": "ThundershockV4",
+    "tags": [
+      "element:electric",
+      "shape:lightning",
+      "category:special"
+    ]
+  },
+  {
+    "id": 92,
+    "key": "toxic",
+    "name": "剧毒",
+    "attribute": "毒",
+    "family": "atlas18fx",
+    "effect_group": "venom",
+    "source": "atlas18fx/fx.cpp",
+    "parameters": [
+      {
+        "name": "life",
+        "value": 0.53
+      },
+      {
+        "name": "radius",
+        "value": 18
+      },
+      {
+        "name": "count",
+        "value": 16
+      }
+    ],
+    "palette_rgba": [
+      "00000000",
+      "331544ff",
+      "511b71ff",
+      "70219eff",
+      "9e38c5ff",
+      "cc50edff",
+      "e583f6ff",
+      "ffb6ffff",
+      "ffdaffff",
+      "ffffffff",
+      "cc50ed50",
+      "70219e8f"
+    ],
+    "tags": [
+      "毒",
+      "venom",
+      "element:poison",
+      "shape:status",
+      "use:status",
+      "category:status",
+      "stage:apply",
+      "stage:decay",
+      "stage:sustain",
+      "algorithm_group:venom",
+      "family:atlas18fx"
+    ],
+    "renderer": "cpp"
+  },
+  {
+    "id": 94,
+    "key": "psychic",
+    "name": "精神强念",
+    "attribute": "超能力",
+    "renderer": "gdscript",
+    "source": "gdscript/field_projection.gd",
+    "entry": "render",
+    "tags": [
+      "element:psychic",
+      "category:special",
+      "vfx:psychic",
+      "shape:field",
+      "mechanic:metronome",
+      "mechanic:mirror",
+      "mechanic:protect"
+    ],
+    "arguments": [
+      "move_id",
+      "source",
+      "target",
+      "foot",
+      "elapsed",
+      "progress",
+      "hit_age",
+      "success"
+    ],
+    "output": "image"
+  },
+  {
+    "id": 113,
+    "key": "lightscreen",
+    "name": "光墙",
+    "attribute": "超能力",
+    "renderer": "gdscript",
+    "source": "gdscript/projected_screen.gd",
+    "entry": "render",
+    "tags": [
+      "element:psychic",
+      "category:status",
+      "vfx:barrier",
+      "shape:barrier",
+      "mechanic:metronome",
+      "mechanic:snatch"
+    ],
+    "arguments": [
+      "move_id",
+      "root",
+      "delta",
+      "body_offset_y",
+      "t",
+      "duration",
+      "hit_age"
+    ],
+    "output": "back_front_images"
+  },
+  {
+    "id": 115,
+    "key": "reflect",
+    "name": "反射壁",
+    "attribute": "超能力",
+    "renderer": "gdscript",
+    "source": "gdscript/projected_screen.gd",
+    "entry": "render",
+    "tags": [
+      "element:psychic",
+      "category:status",
+      "vfx:barrier",
+      "shape:barrier",
+      "mechanic:metronome",
+      "mechanic:snatch"
+    ],
+    "arguments": [
+      "move_id",
+      "root",
+      "delta",
+      "body_offset_y",
+      "t",
+      "duration",
+      "hit_age"
+    ],
+    "output": "back_front_images"
+  },
+  {
+    "id": 157,
+    "key": "rockslide",
+    "name": "岩崩",
+    "attribute": "岩石",
+    "renderer": "gdscript",
+    "source": "gdscript/field_projection.gd",
+    "entry": "render",
+    "tags": [
+      "element:rock",
+      "category:physical",
+      "vfx:field",
+      "shape:field",
+      "mechanic:metronome",
+      "mechanic:mirror",
+      "mechanic:protect"
+    ],
+    "arguments": [
+      "move_id",
+      "source",
+      "target",
+      "foot",
+      "elapsed",
+      "progress",
+      "hit_age",
+      "success"
+    ],
+    "output": "image"
+  },
+  {
+    "id": 202,
+    "key": "gigadrain",
+    "name": "终极吸取",
+    "attribute": "草",
+    "family": "atlas18fx",
+    "effect_group": "flight",
+    "source": "atlas18fx/fx.cpp",
+    "parameters": [
+      {
+        "name": "life",
+        "value": 0.78
+      },
+      {
+        "name": "radius",
+        "value": 18
+      },
+      {
+        "name": "count",
+        "value": 9
+      }
+    ],
+    "palette_rgba": [
+      "00000000",
+      "124837ff",
+      "116446ff",
+      "118155ff",
+      "47ab44ff",
+      "7dd634ff",
+      "afea55ff",
+      "e1ff77ff",
+      "f0ffbbff",
+      "ffffffff",
+      "7dd63450",
+      "1181558f"
+    ],
+    "tags": [
+      "草",
+      "flight",
+      "element:grass",
+      "shape:burst",
+      "use:drain",
+      "category:special",
+      "stage:cast",
+      "stage:hit",
+      "stage:decay",
+      "algorithm_group:flight",
+      "family:atlas18fx"
+    ],
+    "renderer": "cpp"
+  },
+  {
+    "id": 232,
+    "key": "metalclaw",
+    "name": "金属爪",
+    "attribute": "钢",
+    "family": "atlas18fx",
+    "effect_group": "air",
+    "source": "atlas18fx/fx.cpp",
+    "parameters": [
+      {
+        "name": "life",
+        "value": 0.38
+      },
+      {
+        "name": "radius",
+        "value": 13
+      },
+      {
+        "name": "count",
+        "value": 3
+      },
+      {
+        "name": "approved_hit_scale",
+        "value": 1.6
+      },
+      {
+        "name": "approved_hit_chip_span",
+        "value": 32
+      }
+    ],
+    "palette_rgba": [
+      "00000000",
+      "192743ff",
+      "30405eff",
+      "485979ff",
+      "6d8aa9ff",
+      "92bbd9ff",
+      "b8ddecff",
+      "dfffffff",
+      "efffffff",
+      "ffffffff",
+      "92bbd950",
+      "4859798f"
+    ],
+    "tags": [
+      "钢",
+      "air",
+      "element:steel",
+      "shape:sweep",
+      "use:attack",
+      "category:physical",
+      "stage:cast",
+      "stage:hit",
+      "stage:decay",
+      "algorithm_group:air",
+      "family:atlas18fx",
+      "已定稿",
+      "原6.3程序化"
+    ],
+    "renderer": "cpp"
+  },
+  {
+    "id": 337,
+    "key": "dragonclaw",
+    "name": "龙爪",
+    "attribute": "龙",
+    "family": "atlas18fx",
+    "effect_group": "claw",
+    "source": "atlas18fx/fx.cpp",
+    "parameters": [
+      {
+        "name": "life",
+        "value": 0.38
+      },
+      {
+        "name": "radius",
+        "value": 13
+      },
+      {
+        "name": "count",
+        "value": 3
+      }
+    ],
+    "palette_rgba": [
+      "00000000",
+      "112944ff",
+      "105051ff",
+      "008777ff",
+      "01b989ff",
+      "31e19fff",
+      "85ffbeff",
+      "baffceff",
+      "eaffcfff",
+      "ffffffff",
+      "31e19f50",
+      "0087778f",
+      "00000000"
+    ],
+    "tags": [
+      "龙",
+      "element:dragon",
+      "shape:claw",
+      "category:physical"
+    ],
+    "renderer": "cpp"
+  },
+  {
+    "id": 387,
+    "key": "lastresort",
+    "name": "珍藏",
+    "attribute": "一般",
+    "family": "atlas18fx",
+    "effect_group": "flight",
+    "source": "atlas18fx/fx.cpp",
+    "parameters": [
+      {
+        "name": "life",
+        "value": 0.38
+      },
+      {
+        "name": "radius",
+        "value": 18
+      },
+      {
+        "name": "count",
+        "value": 4
+      }
+    ],
+    "palette_rgba": [
+      "00000000",
+      "503247ff",
+      "78474aff",
+      "a15c4dff",
+      "d08b5aff",
+      "ffbb68ff",
+      "ffd699ff",
+      "fff1cbff",
+      "fff8e5ff",
+      "ffffffff",
+      "ffbb6850",
+      "a15c4d8f"
+    ],
+    "tags": [
+      "一般",
+      "flight",
+      "element:normal",
+      "shape:burst",
+      "use:attack",
+      "category:physical",
+      "stage:cast",
+      "stage:hit",
+      "stage:decay",
+      "algorithm_group:flight",
+      "family:atlas18fx"
+    ],
+    "renderer": "cpp"
+  }
+]

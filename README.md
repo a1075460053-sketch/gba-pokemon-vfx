@@ -2,9 +2,9 @@
 
 GBA 风格的 2D 像素特效算法库，C++20 实现。
 
-- 146 个可调用招式预设，覆盖 18 种属性。
+- 招式预设使用标准招式编号，仅收录已审核版本；算法组件可自行组合。只保留有实际使用证据的算法。
 - 支持坐标、方向、时间、随机种子和命中位置。
-- 双层 320×180 RGBA 输出；另有电弧、曲线喷流、角色附着与空间特效组件。
+- 双层 320×180 RGBA 输出；另有电弧、曲线喷流、角色附着组件。
 - 不依赖游戏引擎，不包含原作图片、音频或 ROM。
 
 ## 构建
@@ -25,14 +25,15 @@ frame.source = {80, 90};
 frame.target = {230, 75};
 frame.time = 0.3f;
 gba_vfx::Image image;
-gba_vfx::render(41, frame, image);
+gba_vfx::render(202, frame, image); // Giga Drain
 ```
 
 按顺序绘制 RGBA 后层、角色与前层。每层 320×180×4 字节。
-预设及参数见 [presets.json](presets.json)，接口见 [effects.hpp](effects.hpp)。
+预设及参数见 [presets.json](presets.json)，C++ 通用接口见 [effects.hpp](effects.hpp)。流体与电弧分别使用 [streams/](streams/) 和 [electric/](electric/) 的专用接口；光墙、反射壁、精神强念和岩崩使用 [gdscript/](gdscript/) 的 Godot 4 接口。
+招式编号参考 [Pokémon Showdown 招式数据](https://github.com/smogon/pokemon-showdown/blob/3d04c821e98f0eb57591433cd517e0a25963319e/data/moves.ts)。
 
 ```sh
-python3 examples/render.py 41 0.3
+python3 examples/render.py 202 0.3
 ```
 
 ## License
