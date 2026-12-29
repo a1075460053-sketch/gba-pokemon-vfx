@@ -1,0 +1,42 @@
+# GBA Pokémon Procedural VFX
+
+GBA 风格的 2D 像素特效算法库，C++20 实现。
+
+- 146 个可调用招式预设，覆盖 18 种属性。
+- 支持坐标、方向、时间、随机种子和命中位置。
+- 双层 320×180 RGBA 输出；另有电弧、曲线喷流、角色附着与空间特效组件。
+- 不依赖游戏引擎，不包含原作图片、音频或 ROM。
+
+## 构建
+
+Linux，G++ 与 zlib 开发库：
+
+```sh
+bash build.sh
+```
+
+## 使用
+
+```cpp
+#include "effects.hpp"
+
+gba_vfx::Frame frame;
+frame.source = {80, 90};
+frame.target = {230, 75};
+frame.time = 0.3f;
+gba_vfx::Image image;
+gba_vfx::render(41, frame, image);
+```
+
+按顺序绘制 RGBA 后层、角色与前层。每层 320×180×4 字节。
+预设及参数见 [presets.json](presets.json)，接口见 [effects.hpp](effects.hpp)。
+
+```sh
+python3 examples/render.py 41 0.3
+```
+
+## License
+
+MIT。电系算法移植自 [PixelFX](https://github.com/patch-gg/pixelfx)，感谢 Patch、Hugo Duprez。原许可证见 [NOTICE.md](NOTICE.md)。
+
+非官方项目，与 Pokémon、Nintendo 无关联。
