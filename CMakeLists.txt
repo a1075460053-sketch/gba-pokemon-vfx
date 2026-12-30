@@ -4,7 +4,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 find_package(ZLIB REQUIRED)
 file(GLOB WRAPPERS CONFIGURE_DEPENDS effects/wrappers/*.cpp)
-add_library(gba_vfx SHARED effects.cpp c_api.cpp streams/stream.cpp ${WRAPPERS}
+add_library(gba_vfx SHARED effects.cpp c_api.cpp z_moves/native/ice_beam.cpp streams/stream.cpp ${WRAPPERS}
   primitives/body/mantle.cpp
   effects/source/orb63/element_ball.cpp)
 target_include_directories(gba_vfx PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} PRIVATE effects/source/firehit63)

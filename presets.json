@@ -503,5 +503,438 @@
       "family:atlas18fx"
     ],
     "renderer": "cpp"
+  },
+  {
+    "id": 622,
+    "key": "breakneckblitz",
+    "name": "究极无敌大冲撞",
+    "attribute": "一般",
+    "family": "z-move",
+    "kind": "normal",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      623
+    ]
+  },
+  {
+    "id": 624,
+    "key": "alloutpummeling",
+    "name": "全力无双激烈拳",
+    "attribute": "格斗",
+    "family": "z-move",
+    "kind": "fight",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_live/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      625
+    ]
+  },
+  {
+    "id": 626,
+    "key": "supersonicskystrike",
+    "name": "极速俯冲轰烈撞",
+    "attribute": "飞行",
+    "family": "z-move",
+    "kind": "flying",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_live/adapter.gd",
+    "entry": "render",
+    "asset_dependency": false,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "provisional",
+    "alias_ids": [
+      627
+    ]
+  },
+  {
+    "id": 628,
+    "key": "aciddownpour",
+    "name": "强酸剧毒灭绝雨",
+    "attribute": "毒",
+    "family": "z-move",
+    "kind": "poison",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter_four.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      629
+    ]
+  },
+  {
+    "id": 630,
+    "key": "tectonicrage",
+    "name": "地隆啸天大终结",
+    "attribute": "地面",
+    "family": "z-move",
+    "kind": "ground",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_live/adapter.gd",
+    "entry": "render",
+    "asset_dependency": false,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      631
+    ]
+  },
+  {
+    "id": 632,
+    "key": "continentalcrush",
+    "name": "毁天灭地巨岩坠",
+    "attribute": "岩石",
+    "family": "z-move",
+    "kind": "rock",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      633
+    ]
+  },
+  {
+    "id": 634,
+    "key": "savagespinout",
+    "name": "绝对捕食回旋斩",
+    "attribute": "虫",
+    "family": "z-move",
+    "kind": "bug",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter_four.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "provisional",
+    "alias_ids": [
+      635
+    ]
+  },
+  {
+    "id": 636,
+    "key": "neverendingnightmare",
+    "name": "无尽暗夜之诱惑",
+    "attribute": "幽灵",
+    "family": "z-move",
+    "kind": "ghost",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter_four.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      637
+    ]
+  },
+  {
+    "id": 638,
+    "key": "corkscrewcrash",
+    "name": "超绝螺旋连击",
+    "attribute": "钢",
+    "family": "z-move",
+    "kind": "steel",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      639
+    ]
+  },
+  {
+    "id": 640,
+    "key": "infernooverdrive",
+    "name": "超强极限爆焰弹",
+    "attribute": "火",
+    "family": "z-move",
+    "kind": "fire",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      641
+    ]
+  },
+  {
+    "id": 642,
+    "key": "hydrovortex",
+    "name": "超级水流大漩涡",
+    "attribute": "水",
+    "family": "z-move",
+    "kind": "water",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/water_z/hydro.gd",
+    "entry": "render",
+    "asset_dependency": false,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      643
+    ]
+  },
+  {
+    "id": 644,
+    "key": "bloomdoom",
+    "name": "绚烂缤纷花怒放",
+    "attribute": "草",
+    "family": "z-move",
+    "kind": "grass",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      645
+    ]
+  },
+  {
+    "id": 646,
+    "key": "gigavolthavoc",
+    "name": "终极伏特狂雷闪",
+    "attribute": "电",
+    "family": "z-move",
+    "kind": "electric",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      647
+    ]
+  },
+  {
+    "id": 648,
+    "key": "shatteredpsyche",
+    "name": "至高精神破坏波",
+    "attribute": "超能力",
+    "family": "z-move",
+    "kind": "psychic",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_live/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      649
+    ]
+  },
+  {
+    "id": 650,
+    "key": "subzeroslammer",
+    "name": "激狂大地万里冰",
+    "attribute": "冰",
+    "family": "z-move",
+    "kind": "ice",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter_four.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "provisional",
+    "alias_ids": [
+      651
+    ],
+    "native_component": "gba_vfx_z_ice_rgba"
+  },
+  {
+    "id": 652,
+    "key": "devastatingdrake",
+    "name": "究极巨龙震天地",
+    "attribute": "龙",
+    "family": "z-move",
+    "kind": "dragon",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_candidates/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      653
+    ]
+  },
+  {
+    "id": 654,
+    "key": "blackholeeclipse",
+    "name": "黑洞吞噬万物灭",
+    "attribute": "恶",
+    "family": "z-move",
+    "kind": "dark",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_live/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      655
+    ]
+  },
+  {
+    "id": 656,
+    "key": "twinkletackle",
+    "name": "可爱星星飞天撞",
+    "attribute": "妖精",
+    "family": "z-move",
+    "kind": "fairy",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/z_live/adapter.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current",
+    "alias_ids": [
+      657
+    ]
+  },
+  {
+    "id": 658,
+    "key": "catastropika",
+    "name": "皮卡皮卡必杀击",
+    "attribute": "电",
+    "family": "z-move",
+    "kind": "pikachu",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/signature_port/pika658.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current"
+  },
+  {
+    "id": 702,
+    "key": "extremeevoboost",
+    "name": "九彩升华齐聚顶",
+    "attribute": "一般",
+    "family": "z-move",
+    "kind": "eevee",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/signature_port/eevee702.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current"
+  },
+  {
+    "id": 719,
+    "key": "10000000voltthunderbolt",
+    "name": "千万伏特",
+    "attribute": "电",
+    "family": "z-move",
+    "kind": "cap",
+    "renderer": "gdscript_composition",
+    "source": "z_moves/signature_port/cap719.gd",
+    "entry": "render",
+    "asset_dependency": true,
+    "tags": [
+      "z-move",
+      "procedural-vfx",
+      "composition"
+    ],
+    "revision_status": "current"
   }
 ]
